@@ -16,8 +16,8 @@ dunce = "1.0"
 etcetera = "0.8"
 ropey = { version = "1.6.1", default-features = false }
 which = "6.0"
-regex-cursor = "0.1.4"
-bitflags = "2.4"
+regex-cursor = "0.1.5"
+bitflags = "2.11"
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { version = "0.52", features = ["Win32_Security", "Win32_Security_Authorization", "Win32_System_Threading"] }
@@ -26,4 +26,4 @@ windows-sys = { version = "0.52", features = ["Win32_Security", "Win32_Security_
 rustix = { version = "0.38", features = ["fs"] }
 
 [dev-dependencies]
-tempfile = "3.10"
+tempfile = "3.11"
